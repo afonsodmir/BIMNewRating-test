@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://java.sun.com/xml/ns/javaee"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+	id="WebApp_ID" version="2.5">
+	<display-name>BIMNewRating</display-name>
+  <error-page>
+    <error-code>404</error-code>
+    <location>/pages/RA0002_ErrorAcesso.jsp</location>
+  </error-page>
+  <error-page>
+    <error-code>500</error-code>
+    <location>/pages/RA0003_ErrorNaoControlado.jsp</location>
+  </error-page>
+	<servlet-mapping>
+	<servlet-name>jakarta.ws.rs.core.Application</servlet-name>
+	<url-pattern>/Relatorios/*</url-pattern>
+	</servlet-mapping>
+	
+	<welcome-file-list>
+		<welcome-file>/Unit</welcome-file>
+	</welcome-file-list>
+	<context-param>
+		<param-name>paramsLocation</param-name>
+	<param-value>C:\P_BIM\Configs\BIMRating</param-value>
+	</context-param>
+	<filter>
+		<filter-name>CharsetFilter</filter-name>
+		<filter-class>com.via.app.filters.CharsetFilter</filter-class>
+		<init-param>
+			<param-name>requestEncoding</param-name>
+			<param-value>UTF-8</param-value>
+		</init-param>
+		</filter>
+		<filter-mapping>
+			<filter-name>CharsetFilter</filter-name>
+			<url-pattern>/*</url-pattern>
+		</filter-mapping>  	
+ 	<filter>
+		<filter-name>SecurityFilter</filter-name>
+		<filter-class>waffle.servlet.NegotiateSecurityFilter</filter-class>
+		<init-param>
+			<param-name>principalFormat</param-name>
+			<param-value>fqn</param-value>
+		</init-param>
+		<init-param>
+			<param-name>roleFormat</param-name>
+			<param-value>both</param-value>
+		</init-param>
+		<init-param>
+			<param-name>allowGuestLogin</param-name>
+			<param-value>false</param-value>
+		</init-param>
+		<init-param>
+			<param-name>securityFilterProviders</param-name>
+			<param-value> waffle.servlet.spi.NegotiateSecurityFilterProvider waffle.servlet.spi.BasicSecurityFilterProvider </param-value>
+		</init-param>
+		<init-param>
+			<param-name>waffle.servlet.spi.NegotiateSecurityFilterProvider/protocols</param-name>
+			<param-value> Negotiate NTLM </param-value>
+		</init-param>
+		<init-param>
+			<param-name>waffle.servlet.spi.BasicSecurityFilterProvider/realm</param-name>
+			<param-value>WaffleFilterDemo</param-value>
+		</init-param>
+	</filter>
+	<filter-mapping>
+		<filter-name>SecurityFilter</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping> 
+<filter>
+		<filter-name>multipartFilter</filter-name>
+		<filter-class>com.via.app.arq.MultipartFilter</filter-class>
+<!--<init-param>
+			<description>
+	            Sets the maximum file size of the uploaded file in bytes. Set to 0 to indicate an
+	            unlimited file size. The example value of 1048576 indicates a maximum file size of
+	            1MB. This parameter is not required and can be removed safely.
+	        </description>
+			<param-name>maxFileSize</param-name>
+			<param-value>3145728</param-value>
+	</init-param> -->
+	</filter>
+	<filter-mapping>
+		<filter-name>multipartFilter</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping>
+	<session-config>
+		<session-timeout>999</session-timeout>
+	</session-config>
+
+	
+</web-app>

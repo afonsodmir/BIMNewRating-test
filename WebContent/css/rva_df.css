@@ -1,0 +1,406 @@
+/*# sourceMappingURL=main.css.map */
+
+:root {
+  --main-Bim-color: #d60064;
+  --Bim-white: #ffffff;
+  --Bim-Dark: #000000;
+}
+
+.commentColapse .card-body {
+  margin-top: 10px;
+}
+
+.commentColapse {
+  position: relative;
+  padding: 0.5rem;
+}
+
+.commentColapse a {
+  color: black;
+  text-decoration: none;
+}
+
+.commentColapse .trashBtn {
+  background-color: transparent;
+  border: none;
+  position: absolute;
+  right: 0.5em;
+}
+
+.commentColapse .editBtn {
+  background-color: transparent;
+  border: none;
+  position: absolute;
+  right: 2.5em;
+}
+
+.commentColapse a:hover {
+  color: black;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.commentColapse a svg {
+  margin-right: 1em;
+  margin-left: 0.5em;
+}
+
+.commentSection textarea#comments {
+  width: 100%;
+}
+
+.commentSection input#fileInput ,input#fileInput2 {
+  width: 30% !important;
+  border: none !important;
+  display: none;
+}
+
+.uploadSection {
+  flex-direction: column;
+}
+.r-border{
+	border: 1px solid #d60064;
+	border-radius: 5px;
+}
+.fileInputLabel {
+  margin-left: 0rem;
+  width: 12rem;
+  font-size: 14px;
+}
+.commentSection .uploadSize {
+  color: #666;
+  margin-top: 1.3em;
+}
+
+.commentSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.client_info .btn .crossSvg {
+  transform: rotate(45deg);
+}
+
+.client_info_RVA h5 {
+  color: var(--main-Bim-color);
+  text-align: center;
+  margin-bottom: 5vh;
+}
+
+.sub-header {
+  margin-left: 3rem;
+  margin-top: 1rem;
+}
+
+.rvaSelection {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 3rem;
+  margin-top: 0.5rem;
+}
+
+.newRVA {
+  background-color: var(--main-Bim-color);
+  color: white;
+  padding: 0em 1.5em;
+  margin-right: 2em;
+  margin-top: 0.7rem;
+  height: 30px;
+  font-size: 0.7em;
+}
+
+.formContent {
+  background-color: rgb(245, 247, 255);
+  padding-top: 2em;
+}
+
+.formContent h4 {
+  text-align: center;
+  color: var(--main-Bim-color);
+  font-weight: 200;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+}
+
+.client_info_RVA .formContent h4 {
+  text-align: center;
+  color: var(--main-Bim-color);
+  font-weight: 200;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+}
+
+.formIdCliente {
+  display: flex;
+  flex-direction: column;
+}
+
+div.formIdCliente  {
+  margin-bottom: 1.5vh;
+}
+
+div.formIdCliente fieldset {
+  flex-direction: row;
+  margin-bottom: 5vh;
+}
+
+div.formIdCliente fieldset legend {
+  margin: 0;
+  width: 35%;
+  text-align: right;
+}
+
+div.formIdCliente fieldset label {
+  margin: 0;
+  width: 10%;
+}
+
+div.formIdCliente  label {
+  display: inline-block;
+  text-align: right;
+  font-size: 13px;
+  margin: 0;
+  width: 35%;
+}
+
+div.formIdCliente legend {
+  font-size: 13px;
+}
+
+div.formIdCliente input[type="text"] {
+  width: 40%;
+  margin-left: 5%;
+  margin-bottom: 10px;  
+}
+
+div.formIdCliente textarea {
+  width: 40%;
+  margin-left: 5%;
+  margin-bottom: 10px;  
+}
+
+div.formIdCliente input[type="number"] {
+  width: 40%;
+  margin-left: 5%;
+  margin-bottom: 10px;
+}
+
+.smallInput {
+  width: 20%;
+  margin-left: 5%;
+  margin-bottom: 10px;  
+}
+
+.buttonSection {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.client_info.client_info_RVA {
+  position: relative;
+}
+
+div.formIdCliente button.verMaisRva {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  border: none;
+  font-size: 14px;
+}
+
+div.formIdCliente .buttonSection input {
+  margin-right: 10px;
+}
+
+div.formIdCliente input.invalidInput {
+  outline: 1.5px solid red;
+}
+
+div.formIdCliente textarea.invalidInput {
+  outline: 1.5px solid red;
+}
+
+.textareaContainer label {
+	vertical-align: middle;
+}
+
+.textareaContainer textarea {
+	vertical-align: middle;
+}
+
+
+.industria {
+  display: none;
+}
+
+.outrosSectores {
+  display: none;
+}
+
+.construcao {
+  display: none;
+}
+
+/* botoes relatorios download */
+
+.content-btt-rel {
+  display: grid;
+  justify-content: 108px;
+  background-color: white;
+  justify-content: space-evenly;
+  margin: 2%;
+}
+
+.content-download-btt .btn-relatorio-custom {
+  background-color: #eee;
+  color: #666 !important;
+  border-bottom: 1px solid #cfcfcf !important;
+  border-radius: 0px;
+  width: -webkit-fill-available;
+  justify-content: center;
+  margin: 0;
+  z-index: 100;
+}
+
+.content-download-btt .btn-relatorio-custom:hover {
+  background-color: #eee;
+  color: #d60064 !important;
+  border-bottom: 1px solid #cfcfcf !important;
+  border-radius: 0px;
+  font-weight: 700;
+}
+
+.content-btt-rel span {
+  display: flex;
+  padding: 7px;
+  background-color: #eee;
+  color: grey;
+  justify-content: center;
+  cursor: pointer;
+  width: 13rem;
+  border-radius: 5px;
+}
+
+.content-btt-rel span img {
+  width: 8%;
+  /* display: flex; */
+  margin-left: 3%;
+}
+
+.content-download-btt {
+  background-color: #eeeeee;
+  color: grey;
+}
+
+.coluna-content-botoes-rel {
+  max-height: 6rem;
+}
+
+.content-files-names {
+  padding: 6px 29px;
+}
+.content-files-names span {
+  color: #666;
+  font-size: 14px;
+}
+.devolve-rg , .resposta-gr{
+	margin-left: auto;
+}
+.td-input {
+  background-color: transparent;
+  width: 90% !important;
+  border: 1px solid #d3d3d3;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+div.formIdCliente .table {
+  font-size: 15px;
+}
+
+#balresumo-options .btn-relatorio-custom ,#Indresumo-options .btn-relatorio-custom  {
+  display: block !important;
+}
+
+
+.pedido__lista {
+  background: #fff;
+  padding: 1rem 1rem 4rem 1rem;
+  border-radius: 5px;
+  -webkit-box-shadow: 0px 0px 10px rgb(102 102 102 / 30%);
+  box-shadow: 0px 0px 10px rgb(102 102 102 / 30%);
+  margin-top: 1rem;
+  flex-direction: column !important;
+}
+
+.pedido__mapa {
+  background: #fff;
+  padding: 1rem 1rem 4rem 1rem;
+  border-radius: 5px;
+  -webkit-box-shadow: 0px 0px 10px rgb(102 102 102 / 30%);
+  box-shadow: 0px 0px 10px rgb(102 102 102 / 30%);
+  margin-top: 1rem;
+  flex-direction: column !important;
+}
+
+#pedidoMapa input:focus {
+  outline: none;
+  outline-style: none;
+  box-shadow: none;
+  border: 1px solid #ddd;
+}
+.filtro-avaliacao select:focus {
+  outline: none;
+  outline-style: none;
+  box-shadow: none;
+  border: 1px solid #ddd;
+}
+
+#pedidoMapa input {
+  color: #666;
+  border: 1px solid #ddd;
+}
+
+.btn-solicitar-mapa {
+  display: flex;
+  justify-content: center;
+  margin-left: 1.3rem;
+}
+
+.btn-consulta-lista-pedido {
+  display: flex;
+  justify-content: center;
+  margin-left: 1.3rem;
+}
+
+.filtro-avaliacao {
+  color: #666;
+  border: 1px solid #ddd;
+}
+
+#data-filtro-avaliacao {
+  color: #666;
+  border: 1px solid #ddd;
+}
+
+.content-table {
+  overflow: auto;
+  max-height: 25rem;
+}
+
+.main-color {
+  color: var(--main-Bim-color);
+}
+
+.avaliacao-input,
+.clientList-input {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  max-width: 70px;
+}
+
+.td-mask-input {
+  max-width: 70px;
+}
